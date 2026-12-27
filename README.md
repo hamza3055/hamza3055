@@ -45,7 +45,20 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 
 ## Tools I use
 
+![PHP, Laravel, MySQL, Redis, Elasticsearch, RabbitMQ, Docker, Kubernetes, AWS, GitHub Actions, GitLab, JavaScript, Vue and Python](https://skillicons.dev/icons?i=php,laravel,mysql,redis,elasticsearch,rabbitmq,docker,kubernetes,aws,githubactions,gitlab,js,vue,python&perline=7)
+
 **Backend & AI** · `PHP 8` `Laravel` `REST APIs` `OpenAI API` `PHPUnit`<br>
 **Data & messaging** · `MySQL` `Redis` `Elasticsearch` `RabbitMQ`<br>
 **Infrastructure** · `Docker` `Kubernetes` `AWS` `GitHub Actions` `GitLab CI`<br>
 **Web & scripting** · `JavaScript` `Vue.js` `Python`
+
+## GitHub activity
+
+<p align="center">
+  <img width="44%" src="https://github-readme-stats-fast.vercel.app/api?username=hamza3055&show_icons=true&hide_rank=true&hide=stars,prs&include_all_commits=true&custom_title=Public%20GitHub%20stats&bg_color=08182b&title_color=64f6ce&icon_color=64f6ce&text_color=bcdaef&hide_border=true&card_width=420" alt="Public GitHub commits, issues and repositories contributed to" />
+  <img width="54%" src="https://streak-stats.demolab.com/?user=hamza3055&background=08182B&ring=64F6CE&fire=64F6CE&currStreakLabel=64F6CE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BCDAEF&dates=BCDAEF&stroke=358E9E&hide_border=true" alt="Total contributions, current streak and longest streak" />
+</p>
+
+![Daily GitHub contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=hamza3055&bg_color=08182b&color=bcdaef&line=64f6ce&point=ffffff&area=true&hide_border=true&custom_title=Contributions%20over%20the%20last%20month)
+
+The stats card covers public work. My contribution history also includes activity in private repositories.
