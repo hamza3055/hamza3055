@@ -1,0 +1,44 @@
+name: Refresh portfolio cards
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [Main]
+    paths: ['.github/workflows/profile-cards.yml', 'cards.py']
+permissions:
+  contents: write
+concurrency: portfolio-cards
+jobs:
+  refresh:
+    if: github.repository == 'hamza3055/hamza3055' && github.ref == 'refs/heads/Main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Refresh public contribution graph
+        id: graph
+        continue-on-error: true
+        run: python3 -I cards.py activity
+      - name: Aggregate primary languages
+        id: langs
+        continue-on-error: true
+        env:
+          PROFILE_METADATA: ${{ secrets.PROFILE_METADATA }}
+        run: python3 -I cards.py languages
+      - name: Publish changed cards only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- activity.svg languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh portfolio cards'
+          gh auth setup-git
+          git push origin HEAD:Main
+      - name: Report incomplete refresh
+        if: steps.graph.outcome == 'failure' || steps.langs.outcome == 'failure'
+        run: exit 1
