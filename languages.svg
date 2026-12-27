@@ -2,45 +2,45 @@
 <rect width="100%" height="100%" rx="14" fill="#08182b"/>
 <text x="36" y="54" fill="#64f6ce" font-size="34" text-anchor="start">Most used languages</text>
 <text x="864" y="52" fill="#bcdaef" font-size="21" text-anchor="end">Dec 2026</text>
-<text x="36" y="96" fill="#bcdaef" font-size="22" text-anchor="start">Primary language across 23 public and private repositories with a label</text>
-<rect x="36.00" y="123" width="286.00" height="19" fill="#ff838a"/>
+<text x="36" y="96" fill="#bcdaef" font-size="22" text-anchor="start">Primary language across 24 public and private repositories with a label</text>
+<rect x="36.00" y="123" width="274.00" height="19" fill="#ff838a"/>
 <circle cx="44" cy="186" r="8" fill="#ff838a"/>
 <text x="64" y="194" fill="white" font-size="23" text-anchor="start">Blade</text>
 <text x="321" y="194" fill="white" font-size="23" text-anchor="end">8</text>
-<text x="434" y="194" fill="#bcdaef" font-size="23" text-anchor="end">34.8%</text>
-<rect x="324.00" y="123" width="250.00" height="19" fill="#f1df5a"/>
+<text x="434" y="194" fill="#bcdaef" font-size="23" text-anchor="end">33.3%</text>
+<rect x="312.00" y="123" width="239.50" height="19" fill="#f1df5a"/>
 <circle cx="44" cy="235" r="8" fill="#f1df5a"/>
 <text x="64" y="243" fill="white" font-size="23" text-anchor="start">JavaScript</text>
 <text x="321" y="243" fill="white" font-size="23" text-anchor="end">7</text>
-<text x="434" y="243" fill="#bcdaef" font-size="23" text-anchor="end">30.4%</text>
-<rect x="576.00" y="123" width="70.00" height="19" fill="#50bfff"/>
+<text x="434" y="243" fill="#bcdaef" font-size="23" text-anchor="end">29.2%</text>
+<rect x="553.50" y="123" width="67.00" height="19" fill="#50bfff"/>
 <circle cx="44" cy="284" r="8" fill="#50bfff"/>
 <text x="64" y="292" fill="white" font-size="23" text-anchor="start">Dockerfile</text>
 <text x="321" y="292" fill="white" font-size="23" text-anchor="end">2</text>
-<text x="434" y="292" fill="#bcdaef" font-size="23" text-anchor="end">8.7%</text>
-<rect x="648.00" y="123" width="70.00" height="19" fill="#abaaff"/>
+<text x="434" y="292" fill="#bcdaef" font-size="23" text-anchor="end">8.3%</text>
+<rect x="622.50" y="123" width="67.00" height="19" fill="#abaaff"/>
 <circle cx="44" cy="333" r="8" fill="#abaaff"/>
 <text x="64" y="341" fill="white" font-size="23" text-anchor="start">PHP</text>
 <text x="321" y="341" fill="white" font-size="23" text-anchor="end">2</text>
-<text x="434" y="341" fill="#bcdaef" font-size="23" text-anchor="end">8.7%</text>
-<rect x="720.00" y="123" width="34.00" height="19" fill="#c287ed"/>
-<circle cx="474" cy="186" r="8" fill="#c287ed"/>
-<text x="494" y="194" fill="white" font-size="23" text-anchor="start">CSS</text>
-<text x="751" y="194" fill="white" font-size="23" text-anchor="end">1</text>
-<text x="864" y="194" fill="#bcdaef" font-size="23" text-anchor="end">4.3%</text>
-<rect x="756.00" y="123" width="34.00" height="19" fill="#ff996a"/>
-<circle cx="474" cy="235" r="8" fill="#ff996a"/>
-<text x="494" y="243" fill="white" font-size="23" text-anchor="start">HTML</text>
+<text x="434" y="341" fill="#bcdaef" font-size="23" text-anchor="end">8.3%</text>
+<rect x="691.50" y="123" width="67.00" height="19" fill="#6296d6"/>
+<circle cx="474" cy="186" r="8" fill="#6296d6"/>
+<text x="494" y="194" fill="white" font-size="23" text-anchor="start">Python</text>
+<text x="751" y="194" fill="white" font-size="23" text-anchor="end">2</text>
+<text x="864" y="194" fill="#bcdaef" font-size="23" text-anchor="end">8.3%</text>
+<rect x="760.50" y="123" width="32.50" height="19" fill="#c287ed"/>
+<circle cx="474" cy="235" r="8" fill="#c287ed"/>
+<text x="494" y="243" fill="white" font-size="23" text-anchor="start">CSS</text>
 <text x="751" y="243" fill="white" font-size="23" text-anchor="end">1</text>
-<text x="864" y="243" fill="#bcdaef" font-size="23" text-anchor="end">4.3%</text>
-<rect x="792.00" y="123" width="34.00" height="19" fill="#6296d6"/>
-<circle cx="474" cy="284" r="8" fill="#6296d6"/>
-<text x="494" y="292" fill="white" font-size="23" text-anchor="start">Python</text>
+<text x="864" y="243" fill="#bcdaef" font-size="23" text-anchor="end">4.2%</text>
+<rect x="795.00" y="123" width="32.50" height="19" fill="#ff996a"/>
+<circle cx="474" cy="284" r="8" fill="#ff996a"/>
+<text x="494" y="292" fill="white" font-size="23" text-anchor="start">HTML</text>
 <text x="751" y="292" fill="white" font-size="23" text-anchor="end">1</text>
-<text x="864" y="292" fill="#bcdaef" font-size="23" text-anchor="end">4.3%</text>
-<rect x="828.00" y="123" width="34.00" height="19" fill="#64f6ce"/>
+<text x="864" y="292" fill="#bcdaef" font-size="23" text-anchor="end">4.2%</text>
+<rect x="829.50" y="123" width="32.50" height="19" fill="#64f6ce"/>
 <circle cx="474" cy="333" r="8" fill="#64f6ce"/>
 <text x="494" y="341" fill="white" font-size="23" text-anchor="start">Vue</text>
 <text x="751" y="341" fill="white" font-size="23" text-anchor="end">1</text>
-<text x="864" y="341" fill="#bcdaef" font-size="23" text-anchor="end">4.3%</text>
+<text x="864" y="341" fill="#bcdaef" font-size="23" text-anchor="end">4.2%</text>
 </svg>
