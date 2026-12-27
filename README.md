@@ -6,6 +6,16 @@
 
 I’m Hamza. I build Laravel APIs and integrate AI into everyday tools, from restaurant training to job search. I’m pursuing an **M.Sc. in Computer and Systems Engineering at TU Ilmenau** in Germany.
 
+## Featured public project
+
+### [ShiftGuard ↗](https://github.com/hamza3055/shiftguard) · Scheduling API
+
+What happens when two managers book the same employee at once? I built a PHP API that prevents overlapping shifts and safely handles retries after a timeout. The integration tests race two independent HTTP servers against the same SQLite database.
+
+`PHP 8.4` `SQLite` `Docker` `Concurrency testing`
+
+[Read the transaction logic](https://github.com/hamza3055/shiftguard/blob/Main/ShiftStore.php) · [Explore the tests](https://github.com/hamza3055/shiftguard/blob/Main/test.py)
+
 ## Selected engineering work
 
 Most of my product work lives in private repositories. Here’s what I built and how it changed the way people used those systems.
