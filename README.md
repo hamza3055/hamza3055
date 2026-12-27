@@ -55,7 +55,13 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 
 ## Backend snippets
 
-Three runnable Gists with sample data and expected results.
+### Laravel 13
+
+- **[OpenAI ticket classifier](https://gist.github.com/hamza3055/ccef9e70700096b7f72937d62421682e)** — Request a structured category from the Responses API and flag unusable results for review.
+- **[AI response cache](https://gist.github.com/hamza3055/08870b4bbe24d92e50b61c9e959dcf27)** — Use tenant-specific keys and atomic locks to avoid duplicate calls when several workers miss the cache.
+- **[Order feed pagination](https://gist.github.com/hamza3055/d4282c3c411fcb49896056c7a4282f2d)** — Page through paid orders using a timestamp and ID cursor, with a matching composite index.
+
+### SQL, PHP and Python
 
 - **[SQL · Find booking gaps](https://gist.github.com/hamza3055/800e49a37962215dd80e3f22bbd2573e)** — Find free time even when one booking sits entirely inside another.
 - **[PHP · Query a local day in UTC](https://gist.github.com/hamza3055/42aff461bb7718403c19807bc4e5687e)** — Handle daylight saving changes while keeping the timestamp column indexable.
