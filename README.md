@@ -52,6 +52,8 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 **Infrastructure** · `Docker` `Kubernetes` `AWS` `GitHub Actions` `GitLab CI`<br>
 **Web & scripting** · `JavaScript` `Vue.js` `Python`
 
+![Most used languages by repository, including private work, December 2026. Blade 8, JavaScript 7, Dockerfile 2, PHP 2, CSS 1, HTML 1, Python 1, Vue 1. Six unlabeled repositories excluded.](./languages.png)
+
 ## GitHub activity
 
 ![Total contributions in the last 12 months](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fhamza3055%3Fy%3Dlast&query=%24.total.lastYear&label=Last+12+months&style=for-the-badge&color=64f6ce&labelColor=08182b) **contributions across public and private repositories**
