@@ -1,10 +1,10 @@
-![Hamza Waheed Khatana — Backend Engineering and AI Integration, Germany](./banner.png)
+![Hamza Waheed Khatana — Backend engineering and AI integration. Open to Werkstudent roles. 5+ years building web applications, 40% lower geo-query latency and 80% less manual deployment work.](./banner.png)
 
-I’m Hamza, a backend developer with **5+ years building PHP and Laravel applications**. I’ve worked on everything from location search and payroll to AI tools for restaurant training.
+<p align="center">
+  <strong><a href="https://www.linkedin.com/in/hamza-waheed-khatana/">LinkedIn ↗</a>　 · 　<a href="#selected-engineering-work">Projects</a>　 · 　<a href="#tools-i-use">Tech stack</a>　 · 　<a href="#github-activity">Activity</a></strong>
+</p>
 
-I’m pursuing an **M.Sc. in Computer and Systems Engineering at TU Ilmenau** and looking for working student (Werkstudent) opportunities in backend engineering and AI integration in Germany.
-
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/hamza-waheed-khatana/) · [View public code ↗](https://github.com/hamza3055/DigitalClock)
+I’m Hamza. I build Laravel APIs and integrate AI into everyday tools, from restaurant training to job search. I’m pursuing an **M.Sc. in Computer and Systems Engineering at TU Ilmenau** in Germany.
 
 ## Selected engineering work
 
