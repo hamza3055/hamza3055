@@ -22,7 +22,7 @@ What happens when two managers book the same employee at once? I built a PHP API
 
 `PHP 8.4` `SQLite` `Docker` `Concurrency testing`
 
-[Read the transaction logic](https://github.com/hamza3055/shiftguard/blob/Main/ShiftStore.php) · [Explore the tests](https://github.com/hamza3055/shiftguard/blob/Main/test.py)
+[Try the booking demo](https://hamza3055.github.io/shiftguard/) · [Read the transaction logic](https://github.com/hamza3055/shiftguard/blob/Main/ShiftStore.php) · [Explore the tests](https://github.com/hamza3055/shiftguard/blob/Main/test.py)
 
 ## Selected engineering work
 
