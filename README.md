@@ -52,7 +52,7 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 **Infrastructure** · `Docker` `Kubernetes` `AWS` `GitHub Actions` `GitLab CI`<br>
 **Web & scripting** · `JavaScript` `Vue.js` `Python`
 
-![Most used languages by repository, including private work](./languages.svg)
+![Most used languages by total bytes of code across public and private repositories](./languages.svg)
 
 ## GitHub activity
 

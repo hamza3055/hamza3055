@@ -7,6 +7,7 @@ from collections import Counter
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 USER = 'hamza3055'
@@ -21,26 +22,34 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def github_json(path, token):
+    request = Request('https://api.github.com' + path,
+                      headers={'Authorization': 'Bearer ' + token, 'Accept':'application/vnd.github+json'})
+    with build_opener(NoRedirect).open(request, timeout=30) as response:
+        return json.load(response)
+
+
 def languages(token):
     counts = Counter()
     seen = set()
     private = False
     for page in range(1, 101):
-        req = Request(f'https://api.github.com/user/repos?affiliation=owner&per_page=100&page={page}&sort=full_name',
-                      headers={'Authorization': 'Bearer ' + token, 'Accept':'application/vnd.github+json'})
-        with build_opener(NoRedirect).open(req, timeout=30) as response:
-            rows = json.load(response)
+        rows = github_json(f'/user/repos?affiliation=owner&per_page=100&page={page}&sort=full_name', token)
         for repo in rows:
             if repo['owner']['login'] != USER or repo['id'] in seen:
                 raise ValueError()
             seen.add(repo['id'])
             private |= repo['private']
-            if repo['language']:
-                counts[repo['language']] += 1
+            # Read only the aggregate byte map, including secondary languages.
+            name = quote(repo['name'], safe='')
+            sizes = github_json(f'/repos/{USER}/{name}/languages', token)
+            if not isinstance(sizes, dict) or any(type(n) is not int or n < 0 for n in sizes.values()):
+                raise ValueError()
+            counts.update({lang: n for lang, n in sizes.items() if n})
         if len(rows) < 100:
             if not private or not counts:
                 raise ValueError()
-            return counts
+            return counts, len(seen)
     raise ValueError()
 
 
@@ -54,22 +63,30 @@ def save(name, height, parts):
     Path(name+'.svg').write_text('\n'.join(svg)+'\n')
 
 
-def language_card(counts):
+def size_label(value):
+    for unit in ('B', 'KB', 'MB', 'GB', 'TB'):
+        if value < 1000:
+            return f'{value:.3g} {unit}' if value < 100 else f'{value:.0f} {unit}'
+        value /= 1000
+    return f'{value:.1f} PB'
+
+
+def language_card(counts, repo_count):
     total = sum(counts.values())
     top = sorted(counts.items(), key=lambda p:(-p[1],p[0]))
     if len(top) > 8:
         top = top[:7]+[('Other',sum(v for k,v in top[7:]))]
     parts = [text(36,54,'Most used languages',34,MINT),text(864,52,date.today().strftime('%b %Y'),21,LIGHT,'end'),
-             text(36,96,f'Primary language across {total} public and private repositories with a label',22)]
+             text(36,96,f'{total:,} bytes of code across {repo_count} public and private repositories',22)]
     start = 36
     for i,(lang,n) in enumerate(top):
         width = 828*n/total
         color = COLORS.get(lang,['#82acff','#ffa676','#88ecbb','#ce96ff'][i%4])
         x,y = 36+430*(i//4), 194+49*(i%4)
-        parts += [f'<rect x="{start:.2f}" y="123" width="{max(1,width-2):.2f}" height="19" fill="{color}"/>',
+        parts += [f'<rect x="{start:.2f}" y="123" width="{width:.2f}" height="19" fill="{color}"/>',
                   f'<circle cx="{x+8}" cy="{y-8}" r="8" fill="{color}"/>',
-                  text(x+28,y,lang if len(lang)<=19 else lang[:18]+'…',23,'white'),
-                  text(x+285,y,n,23,'white','end'),text(x+398,y,f'{n/total:.1%}',23,LIGHT,'end')]
+                  text(x+28,y,lang if len(lang)<=13 else lang[:12]+'…',22,'white'),
+                  text(x+295,y,size_label(n),20,'white','end'),text(x+398,y,f'{n/total:.1%}' if n/total >= .001 else '<0.1%',22,LIGHT,'end')]
         start += width
     save('languages',194+49*(min(4,len(top))-1)+40,parts)
 
@@ -103,7 +120,7 @@ if __name__ == '__main__':
         if sys.argv[1] == 'activity':
             activity_card()
         elif os.environ.get('PROFILE_METADATA'):
-            language_card(languages(os.environ['PROFILE_METADATA']))
+            language_card(*languages(os.environ['PROFILE_METADATA']))
         else:
             print('::warning::No PROFILE_METADATA secret. Keeping the last language snapshot.')
     except Exception:
