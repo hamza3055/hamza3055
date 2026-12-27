@@ -52,7 +52,7 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 **Infrastructure** · `Docker` `Kubernetes` `AWS` `GitHub Actions` `GitLab CI`<br>
 **Web & scripting** · `JavaScript` `Vue.js` `Python`
 
-![Most used languages by repository, including private work, December 2026. Blade 8, JavaScript 7, Dockerfile 2, PHP 2, CSS 1, HTML 1, Python 1, Vue 1. Six unlabeled repositories excluded.](./languages.png)
+![Most used languages by repository, including private work](./languages.svg)
 
 ## GitHub activity
 
@@ -64,7 +64,7 @@ Most of my work is in private repositories. GitHub counts those contributions wi
   <img width="495" src="https://streak-stats.demolab.com/?user=hamza3055&background=08182B&ring=64F6CE&fire=64F6CE&currStreakLabel=64F6CE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BCDAEF&dates=BCDAEF&stroke=358E9E&hide_border=true" alt="Total contributions, current streak and longest streak" />
 </p>
 
-![Daily GitHub contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=hamza3055&bg_color=08182b&color=bcdaef&line=64f6ce&point=ffffff&area=true&hide_border=true&custom_title=Contributions%20over%20the%20last%20month)
+![Daily contributions over the last 30 days](./activity.svg)
 
 <details>
 <summary>Public repository statistics</summary>
