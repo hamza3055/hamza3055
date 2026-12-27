@@ -54,11 +54,19 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 
 ## GitHub activity
 
+![Total contributions in the last 12 months](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fhamza3055%3Fy%3Dlast&query=%24.total.lastYear&label=Last+12+months&style=for-the-badge&color=64f6ce&labelColor=08182b) **contributions across public and private repositories**
+
+Most of my work is in private repositories. GitHub counts those contributions without showing project names or code.
+
 <p align="center">
-  <img width="44%" src="https://github-readme-stats-fast.vercel.app/api?username=hamza3055&show_icons=true&hide_rank=true&hide=stars,prs&include_all_commits=true&custom_title=Public%20GitHub%20stats&bg_color=08182b&title_color=64f6ce&icon_color=64f6ce&text_color=bcdaef&hide_border=true&card_width=420" alt="Public GitHub commits, issues and repositories contributed to" />
-  <img width="54%" src="https://streak-stats.demolab.com/?user=hamza3055&background=08182B&ring=64F6CE&fire=64F6CE&currStreakLabel=64F6CE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BCDAEF&dates=BCDAEF&stroke=358E9E&hide_border=true" alt="Total contributions, current streak and longest streak" />
+  <img width="495" src="https://streak-stats.demolab.com/?user=hamza3055&background=08182B&ring=64F6CE&fire=64F6CE&currStreakLabel=64F6CE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BCDAEF&dates=BCDAEF&stroke=358E9E&hide_border=true" alt="Total contributions, current streak and longest streak" />
 </p>
 
 ![Daily GitHub contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=hamza3055&bg_color=08182b&color=bcdaef&line=64f6ce&point=ffffff&area=true&hide_border=true&custom_title=Contributions%20over%20the%20last%20month)
 
-The stats card covers public work. My contribution history also includes activity in private repositories.
+<details>
+<summary>Public repository statistics</summary>
+
+<img width="420" src="https://github-readme-stats-fast.vercel.app/api?username=hamza3055&show_icons=true&hide_rank=true&hide=stars,prs&include_all_commits=true&custom_title=Public%20GitHub%20stats&bg_color=08182b&title_color=64f6ce&icon_color=64f6ce&text_color=bcdaef&hide_border=true&card_width=420" alt="Public GitHub commits, issues and repositories contributed to" />
+
+</details>
