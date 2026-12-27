@@ -53,6 +53,14 @@ I integrated the OpenAI API into a Laravel learning platform to generate trainin
 
 </details>
 
+## Backend snippets
+
+Three runnable Gists with sample data and expected results.
+
+- **[SQL · Find booking gaps](https://gist.github.com/hamza3055/800e49a37962215dd80e3f22bbd2573e)** — Find free time even when one booking sits entirely inside another.
+- **[PHP · Query a local day in UTC](https://gist.github.com/hamza3055/42aff461bb7718403c19807bc4e5687e)** — Handle daylight saving changes while keeping the timestamp column indexable.
+- **[Python · Find slow API routes](https://gist.github.com/hamza3055/dc897f249c41e5e9ac6c8ca163be221b)** — Rank routes by p95 latency and compare median response times and 5xx rates.
+
 ## Tools I use
 
 ![PHP, Laravel, MySQL, Redis, Elasticsearch, RabbitMQ, Docker, Kubernetes, AWS, GitHub Actions, GitLab, JavaScript, Vue and Python](https://skillicons.dev/icons?i=php,laravel,mysql,redis,elasticsearch,rabbitmq,docker,kubernetes,aws,githubactions,gitlab,js,vue,python&perline=7)
