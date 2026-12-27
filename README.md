@@ -8,21 +8,39 @@ I’m Hamza. I build Laravel APIs and integrate AI into everyday tools, from res
 
 ## Featured public projects
 
-### [Triage Desk ↗](https://github.com/hamza3055/laravel-triage-desk) · AI support inbox
+### [Triage Desk](https://github.com/hamza3055/laravel-triage-desk) · AI support inbox
 
-Try a complete support workflow with Docker and no API key. A Redis worker suggests a ticket category, a reviewer makes the final decision, and MySQL keeps both results. Switch to OpenAI for structured classification.
+Try classifying a support ticket, then override the suggestion. The browser demo runs locally without a key. The Laravel app can use the OpenAI Responses API and keeps both decisions in MySQL.
 
-`Laravel 13` `OpenAI Responses API` `Redis` `MySQL` `Docker`
+![Laravel 13](https://img.shields.io/badge/Laravel%2013-142c46?style=flat-square&logo=laravel&logoColor=FF6459) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-142c46?style=flat-square&logo=openai&logoColor=64F6CE) ![Redis](https://img.shields.io/badge/Redis-142c46?style=flat-square&logo=redis&logoColor=FF6057) ![MySQL](https://img.shields.io/badge/MySQL-142c46?style=flat-square&logo=mysql&logoColor=8FD5FF) ![Docker](https://img.shields.io/badge/Docker-142c46?style=flat-square&logo=docker&logoColor=55BAFF)
 
-[Try the browser demo](https://hamza3055.github.io/laravel-triage-desk/) · [Docker setup](https://github.com/hamza3055/laravel-triage-desk#try-a-ticket) · [See the architecture](https://github.com/hamza3055/laravel-triage-desk#how-it-works)
+[![Triage Desk walkthrough showing a billing ticket from submission to review](https://raw.githubusercontent.com/hamza3055/laravel-triage-desk/Main/walkthrough.gif)](https://hamza3055.github.io/laravel-triage-desk/)
 
-### [ShiftGuard ↗](https://github.com/hamza3055/shiftguard) · Scheduling API
+<p align="center">
+  <a href="https://hamza3055.github.io/laravel-triage-desk/"><img src="./live-demo.svg" alt="Triage Desk live demo" width="146"></a>
+  &nbsp;
+  <a href="https://github.com/hamza3055/laravel-triage-desk"><img src="./view-code.svg" alt="View Triage Desk code" width="146"></a>
+</p>
 
-What happens when two managers book the same employee at once? I built a PHP API that prevents overlapping shifts and safely handles retries after a timeout. The integration tests race two independent HTTP servers against the same SQLite database.
+<p align="center"><a href="https://github.com/hamza3055/laravel-triage-desk#try-a-ticket">Docker setup</a> &nbsp; · &nbsp; <a href="https://github.com/hamza3055/laravel-triage-desk#how-it-works">Architecture</a></p>
 
-`PHP 8.4` `SQLite` `Docker` `Concurrency testing`
+---
 
-[Try the booking demo](https://hamza3055.github.io/shiftguard/) · [Read the transaction logic](https://github.com/hamza3055/shiftguard/blob/Main/ShiftStore.php) · [Explore the tests](https://github.com/hamza3055/shiftguard/blob/Main/test.py)
+### [ShiftGuard](https://github.com/hamza3055/shiftguard) · Scheduling API
+
+Book a shift, retry the same request and try an overlapping time. The PHP integration tests race two HTTP servers against one SQLite database to verify that only one booking succeeds.
+
+![PHP 8.4](https://img.shields.io/badge/PHP%208.4-142c46?style=flat-square&logo=php&logoColor=B2BCFF) ![SQLite](https://img.shields.io/badge/SQLite-142c46?style=flat-square&logo=sqlite&logoColor=88D4FF) ![Docker](https://img.shields.io/badge/Docker-142c46?style=flat-square&logo=docker&logoColor=55BAFF) ![Python tests](https://img.shields.io/badge/Python%20tests-142c46?style=flat-square&logo=python&logoColor=FFDA62) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-142c46?style=flat-square&logo=githubactions&logoColor=A8CDFF)
+
+[![ShiftGuard walkthrough showing a retry, an overlap conflict and a back-to-back shift](https://raw.githubusercontent.com/hamza3055/shiftguard/Main/walkthrough.gif)](https://hamza3055.github.io/shiftguard/)
+
+<p align="center">
+  <a href="https://hamza3055.github.io/shiftguard/"><img src="./live-demo.svg" alt="ShiftGuard live demo" width="146"></a>
+  &nbsp;
+  <a href="https://github.com/hamza3055/shiftguard"><img src="./view-code.svg" alt="View ShiftGuard code" width="146"></a>
+</p>
+
+<p align="center"><a href="https://github.com/hamza3055/shiftguard/blob/Main/ShiftStore.php">Transaction logic</a> &nbsp; · &nbsp; <a href="https://github.com/hamza3055/shiftguard/blob/Main/test.py">Concurrency tests</a></p>
 
 ## Selected engineering work
 
