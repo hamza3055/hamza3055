@@ -1,32 +1,51 @@
-# Hamza
+![Hamza Waheed Khatana — Backend Engineering and AI Integration, Germany](./banner.png)
 
-I build web applications with Laravel, PHP, JavaScript, and MySQL. Most client and product work lives in private repositories.
+I’m Hamza, a backend developer with **5+ years building PHP and Laravel applications**. I’ve worked on everything from location search and payroll to AI tools for restaurant training.
 
-## Focus
+I’m pursuing an **M.Sc. in Computer and Systems Engineering at TU Ilmenau** and looking for working student (Werkstudent) opportunities in backend engineering and AI integration in Germany.
 
-- Multi-tenant Laravel platforms
-- Academy operations: subscriptions, attendance, fees, and guardian communications
-- Dockerized PHP services
-- Internal automation and job-search tooling
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/hamza-waheed-khatana/) · [View public code ↗](https://github.com/hamza3055/DigitalClock)
 
-## Selected work
+## Selected engineering work
 
-| Project | Summary |
+Most of my product work lives in private repositories. Here’s what I built and how it changed the way people used those systems.
+
+### Serendipity · Location search and routing
+
+As backend lead, I cut **geo-query latency by 40%** by optimizing Laravel and Elasticsearch APIs. I integrated OSRM for routing and deployed the services on AWS with load balancing, automatic scaling and CloudWatch monitoring.
+
+### ChatOps · Self-service deployments
+
+QA engineers could launch isolated test environments directly from Google Chat. I connected chat commands to Docker deployments and used Dnsmasq for local name resolution. That cut **manual deployment effort by 80%** and brought QA cycles down from hours to minutes.
+
+### Tipshare · AI for restaurant training
+
+I integrated the OpenAI API into a Laravel learning platform to generate training content and automate replies. I wrote unit tests for the AI response module and automated deployments with GitLab CI.
+
+## More projects
+
+| Project | What I built |
 | --- | --- |
-| Darsgah | Academy platform for owner subscriptions, staff portals, attendance, fees, and guardian messaging |
-| AI Job Search | Local job-search workflow for evaluating roles, tailoring CVs, and preparing applications |
-| Agentic MVP Stack | JavaScript starter for an agent-backed MVP service |
-| Job Portal | Laravel hiring platform for candidates and hiring managers |
-| Serindiptys | Dockerized Laravel application with separate web, PHP, and database services |
+| **Darsgah** | An academy platform where staff track attendance, manage fees and message guardians. |
+| **AI Job Search** | A local workflow for comparing roles, tailoring CVs and preparing applications. |
+| **Shift-Fish** | The backend for shift scheduling, wage calculations and payroll. |
+| **BulkDrop** | Buyer and seller APIs, plus a release pipeline that cut deployment time by **30%**. |
+| **[DigitalClock](https://github.com/hamza3055/DigitalClock)** | A public browser clock built with HTML, CSS and JavaScript. |
 
-## Public samples
+<details>
+<summary><strong>Additional projects and research</strong></summary>
 
-- [DigitalClock](https://github.com/hamza3055/DigitalClock) — browser clock built with HTML, CSS, and JavaScript
+- **StampBox** — Designed the database and backend, integrated payments and shipping, and built email and SMS campaigns with Amazon SES and Twilio.
+- **Agentic MVP Stack** — A JavaScript starter for building a service around an AI agent.
+- **Job Portal** — A Laravel hiring platform for candidates and hiring managers.
+- **Serindiptys** — A Docker setup with separate web, PHP and database services.
+- **Wireless Research Lab, UET Peshawar** — Used MATLAB to study underwater wireless sensor networks and contributed to research published in *Sensors*.
 
-## Stack
+</details>
 
-`Laravel` `PHP` `JavaScript` `Vue` `MySQL` `Docker` `Python`
+## Tools I use
 
-## Contact
-
-GitHub: [@hamza3055](https://github.com/hamza3055)
+**Backend & AI** · `PHP 8` `Laravel` `REST APIs` `OpenAI API` `PHPUnit`<br>
+**Data & messaging** · `MySQL` `Redis` `Elasticsearch` `RabbitMQ`<br>
+**Infrastructure** · `Docker` `Kubernetes` `AWS` `GitHub Actions` `GitLab CI`<br>
+**Web & scripting** · `JavaScript` `Vue.js` `Python`
