@@ -1,12 +1,20 @@
 ![Hamza Waheed Khatana — Backend engineering and AI integration. Open to Werkstudent roles. 5+ years building web applications, 40% lower geo-query latency and 80% less manual deployment work.](./banner.png)
 
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/hamza-waheed-khatana/">LinkedIn ↗</a>　 · 　<a href="#selected-engineering-work">Projects</a>　 · 　<a href="#tools-i-use">Tech stack</a>　 · 　<a href="#github-activity">Activity</a></strong>
+  <strong><a href="https://www.linkedin.com/in/hamza-waheed-khatana/">LinkedIn ↗</a>　 · 　<a href="#featured-public-projects">Projects</a>　 · 　<a href="#tools-i-use">Tech stack</a>　 · 　<a href="#github-activity">Activity</a></strong>
 </p>
 
 I’m Hamza. I build Laravel APIs and integrate AI into everyday tools, from restaurant training to job search. I’m pursuing an **M.Sc. in Computer and Systems Engineering at TU Ilmenau** in Germany.
 
-## Featured public project
+## Featured public projects
+
+### [Triage Desk ↗](https://github.com/hamza3055/laravel-triage-desk) · AI support inbox
+
+Try a complete support workflow with Docker and no API key. A Redis worker suggests a ticket category, a reviewer makes the final decision, and MySQL keeps both results. Switch to OpenAI for structured classification.
+
+`Laravel 13` `OpenAI Responses API` `Redis` `MySQL` `Docker`
+
+[Try the demo](https://github.com/hamza3055/laravel-triage-desk#try-a-ticket) · [See the architecture](https://github.com/hamza3055/laravel-triage-desk#how-it-works)
 
 ### [ShiftGuard ↗](https://github.com/hamza3055/shiftguard) · Scheduling API
 
