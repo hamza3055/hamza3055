@@ -14,7 +14,7 @@ Try a complete support workflow with Docker and no API key. A Redis worker sugge
 
 `Laravel 13` `OpenAI Responses API` `Redis` `MySQL` `Docker`
 
-[Try the demo](https://github.com/hamza3055/laravel-triage-desk#try-a-ticket) · [See the architecture](https://github.com/hamza3055/laravel-triage-desk#how-it-works)
+[Try the browser demo](https://hamza3055.github.io/laravel-triage-desk/) · [Docker setup](https://github.com/hamza3055/laravel-triage-desk#try-a-ticket) · [See the architecture](https://github.com/hamza3055/laravel-triage-desk#how-it-works)
 
 ### [ShiftGuard ↗](https://github.com/hamza3055/shiftguard) · Scheduling API
 
