@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="381" viewBox="0 0 900 381" font-family="Arial,sans-serif">
 <rect width="100%" height="100%" rx="14" fill="#08182b"/>
 <text x="36" y="54" fill="#64f6ce" font-size="34" text-anchor="start">Most used languages</text>
-<text x="864" y="52" fill="#bcdaef" font-size="21" text-anchor="end">Dec 2026</text>
+<text x="864" y="52" fill="#bcdaef" font-size="21" text-anchor="end">Jan 2027</text>
 <text x="36" y="96" fill="#bcdaef" font-size="22" text-anchor="start">212,129,606 bytes of code across 34 public and private repositories</text>
 <rect x="36.00" y="123" width="436.17" height="19" fill="#abaaff"/>
 <circle cx="44" cy="186" r="8" fill="#abaaff"/>
